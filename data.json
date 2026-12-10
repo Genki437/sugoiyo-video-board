@@ -81,17 +81,17 @@
     {
       "no": "5",
       "project": "john_manjiro_motion2d",
-      "status": "未投稿",
-      "publish_at": "",
+      "status": "公開予約",
+      "publish_at": "2026-12-11 19:00",
       "title": "ジョン万次郎　14歳で漂流した漁師の子を、なぜアメリカの町は180年忘れないのか",
-      "youtube_url": "",
+      "youtube_url": "https://youtu.be/i3e51ByBhA8",
       "video_drive": "https://drive.google.com/file/d/1aiqW-XRPTkIRs2ZOU8F-mtHp1PQmouaZ/view?usp=drivesdk",
       "thumbnail_drive": "https://drive.google.com/file/d/1gUhUbisiOvRjI39Bq8r0pZQ8dnrl2Ogl/view?usp=drivesdk",
       "folder_drive": "https://drive.google.com/drive/folders/1rGvxXFZB7vdF5Acr7S8ITuT9_Hz7YEQi",
-      "video_id": "",
+      "video_id": "i3e51ByBhA8",
       "video_sha256": "4f591e1e57b18c58fc2b670e857b72f03bcfefa006d2a033afa1718f959e17ed",
       "thumbnail_sha256": "5b5777dd0188c393878f1cf834620af94225e49b8ccc6c4b7ee7f4e004addb97",
-      "updated_at": "2026-12-11 00:45",
+      "updated_at": "2026-12-11 01:00",
       "ab_thumbnails": [
         {
           "label": "A_大統領の手紙",
@@ -106,6 +106,47 @@
           "url": "https://drive.google.com/file/d/1-DcJ-ro-eOO_0-pE6QqHSCETOQNXoasN/view?usp=drivesdk"
         }
       ]
+    },
+    {
+      "no": "6",
+      "project": "shimano_motion2d",
+      "status": "公開済み",
+      "publish_at": "2026-12-02 19:00",
+      "title": "自転車を1台も売らない会社が、なぜツール・ド・フランス22チーム中16チームに選ばれたのか【シマノ100年】",
+      "youtube_url": "https://youtu.be/CQ-veGI0q34",
+      "video_drive": "https://drive.google.com/file/d/1gH_wsIjolYyFCF0Of03nIKUtK12n06F3/view?usp=drivesdk",
+      "thumbnail_drive": "https://drive.google.com/file/d/10crXA79CtCC6JdYFZtrWgYz5Zuzi39OK/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/12Dj_Ed4SdCaYWJntXwKOM_Y3wqEK7SKC",
+      "video_id": "CQ-veGI0q34",
+      "video_sha256": "1294c3a5ca96e8c6fa31e47c1a79d3293d14341d773cd7f4f8164d2622477797",
+      "thumbnail_sha256": "1e9a91e106071f2058c251f18ff04592206bebe21e05903f164a933ec02850d3",
+      "updated_at": "2026-12-11 00:59",
+      "ab_thumbnails": [
+        {
+          "label": "C_左右比較",
+          "url": "https://drive.google.com/file/d/1UKwn_HuId3MsKuQ8KVco2aWBj0IIVUH5/view?usp=drivesdk"
+        },
+        {
+          "label": "D_歯車の職人",
+          "url": "https://drive.google.com/file/d/1B784Zes4_CTLyp8nUCzOM0wYjkrH7h3l/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "no": "7",
+      "project": "tokyo_suido_motion2d",
+      "status": "公開済み",
+      "publish_at": "2026-11-29 19:00",
+      "title": "東京の水道はなぜ「漏水3%台」になれたのか｜焼け跡から世界最高水準へ",
+      "youtube_url": "https://youtu.be/HaCprNRHJzY",
+      "video_drive": "https://drive.google.com/file/d/19iSktOmlVegr5-yh8BYYciyD_K5PtBYH/view?usp=drivesdk",
+      "thumbnail_drive": "https://drive.google.com/file/d/1F1VZfipOJL_tNEytAYNsmPJtPgCcGbZV/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/1Cvw85ir2Z7Rh0iJKIB1u9nsdPUUMh2-Z",
+      "video_id": "HaCprNRHJzY",
+      "video_sha256": "c887b875ed478b8d8592837f34dcddc886c09f4e6019188572417b4814554ae9",
+      "thumbnail_sha256": "de9302a11cbce21b38f9b5ad04023a97d26ab20db00eeb057f5d5aa48ed78a3b",
+      "updated_at": "2026-12-11 01:00",
+      "ab_thumbnails": []
     }
   ]
 }
