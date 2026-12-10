@@ -2,33 +2,36 @@
   "channel": "日本すごいよ",
   "rows": [
     {
-      "no": "5",
-      "project": "john_manjiro_motion2d",
-      "status": "未投稿",
-      "publish_at": "",
-      "title": "ジョン万次郎　14歳で漂流した漁師の子を、なぜアメリカの町は180年忘れないのか",
-      "youtube_url": "",
-      "video_drive": "https://drive.google.com/file/d/1aiqW-XRPTkIRs2ZOU8F-mtHp1PQmouaZ/view?usp=drivesdk",
-      "thumbnail_drive": "https://drive.google.com/file/d/1gUhUbisiOvRjI39Bq8r0pZQ8dnrl2Ogl/view?usp=drivesdk",
-      "folder_drive": "https://drive.google.com/drive/folders/1rGvxXFZB7vdF5Acr7S8ITuT9_Hz7YEQi",
-      "video_id": "",
-      "video_sha256": "4f591e1e57b18c58fc2b670e857b72f03bcfefa006d2a033afa1718f959e17ed",
-      "thumbnail_sha256": "5b5777dd0188c393878f1cf834620af94225e49b8ccc6c4b7ee7f4e004addb97",
-      "updated_at": "2026-12-11 00:45",
-      "ab_thumbnails": [
-        {
-          "label": "A_大統領の手紙",
-          "url": "https://drive.google.com/file/d/1x7nszS0fdQW5Ay8CJCD7wAvli_gVoZxw/view?usp=drivesdk"
-        },
-        {
-          "label": "B_教会の席",
-          "url": "https://drive.google.com/file/d/1-tj-jvbrLthY8GuLTgpVTI01AdCagJzc/view?usp=drivesdk"
-        },
-        {
-          "label": "C_黒船",
-          "url": "https://drive.google.com/file/d/1-DcJ-ro-eOO_0-pE6QqHSCETOQNXoasN/view?usp=drivesdk"
-        }
-      ]
+      "no": "1",
+      "project": "shinkansen",
+      "status": "公開済み",
+      "publish_at": "2026-08-19 19:00",
+      "title": "新幹線はなぜ実現できたのか？世界に笑われた計画の舞台裏",
+      "youtube_url": "https://youtu.be/LUplZAMDOXg",
+      "video_drive": "https://drive.google.com/file/d/1OTQUKDeuwYKpkj0hQXXintGSlFikqkJO/view?usp=drivesdk",
+      "thumbnail_drive": "https://drive.google.com/file/d/1_LZ1o5ak88ek3pkGhbj-nDb7JblPvJvk/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/1L1z9miWIEpTfFz0yzruBVEuqfmK1BbIn",
+      "video_id": "LUplZAMDOXg",
+      "video_sha256": "361347b95cd62de9c2fc950084fe2a0f586bb856bc48ae741c134280d76e98d4",
+      "thumbnail_sha256": "417c2c1a442c972fe0d5ffc1e0ef450197afada2fa857130ba9f476a84f8fc25",
+      "updated_at": "2026-10-10 03:34",
+      "ab_thumbnails": []
+    },
+    {
+      "no": "2",
+      "project": "nanopass33",
+      "status": "公開済み",
+      "publish_at": "2026-09-02 19:00",
+      "title": "100社以上に連絡しても進まなかった「不可能な針」は、なぜ実現できたのか",
+      "youtube_url": "https://youtu.be/ONxrDCo180A",
+      "video_drive": "",
+      "thumbnail_drive": "",
+      "folder_drive": "",
+      "video_id": "ONxrDCo180A",
+      "video_sha256": "57f4504d9d38655fd8f9f81ceab9b6790c51f0d47d0814de1e75cc678cbd4486",
+      "thumbnail_sha256": "1562afe97810aaa505e7c7067d7b21fc4eb3328f208b23b5f171e162eb325cb9",
+      "updated_at": "2026-09-01 10:38",
+      "ab_thumbnails": []
     },
     {
       "no": "3",
@@ -76,36 +79,33 @@
       "ab_thumbnails": []
     },
     {
-      "no": "2",
-      "project": "nanopass33",
-      "status": "公開済み",
-      "publish_at": "2026-09-02 19:00",
-      "title": "100社以上に連絡しても進まなかった「不可能な針」は、なぜ実現できたのか",
-      "youtube_url": "https://youtu.be/ONxrDCo180A",
-      "video_drive": "",
-      "thumbnail_drive": "",
-      "folder_drive": "",
-      "video_id": "ONxrDCo180A",
-      "video_sha256": "57f4504d9d38655fd8f9f81ceab9b6790c51f0d47d0814de1e75cc678cbd4486",
-      "thumbnail_sha256": "1562afe97810aaa505e7c7067d7b21fc4eb3328f208b23b5f171e162eb325cb9",
-      "updated_at": "2026-09-01 10:38",
-      "ab_thumbnails": []
-    },
-    {
-      "no": "1",
-      "project": "shinkansen",
-      "status": "公開済み",
-      "publish_at": "2026-08-19 19:00",
-      "title": "新幹線はなぜ実現できたのか？世界に笑われた計画の舞台裏",
-      "youtube_url": "https://youtu.be/LUplZAMDOXg",
-      "video_drive": "https://drive.google.com/file/d/1OTQUKDeuwYKpkj0hQXXintGSlFikqkJO/view?usp=drivesdk",
-      "thumbnail_drive": "https://drive.google.com/file/d/1_LZ1o5ak88ek3pkGhbj-nDb7JblPvJvk/view?usp=drivesdk",
-      "folder_drive": "https://drive.google.com/drive/folders/1L1z9miWIEpTfFz0yzruBVEuqfmK1BbIn",
-      "video_id": "LUplZAMDOXg",
-      "video_sha256": "361347b95cd62de9c2fc950084fe2a0f586bb856bc48ae741c134280d76e98d4",
-      "thumbnail_sha256": "417c2c1a442c972fe0d5ffc1e0ef450197afada2fa857130ba9f476a84f8fc25",
-      "updated_at": "2026-10-10 03:34",
-      "ab_thumbnails": []
+      "no": "5",
+      "project": "john_manjiro_motion2d",
+      "status": "未投稿",
+      "publish_at": "",
+      "title": "ジョン万次郎　14歳で漂流した漁師の子を、なぜアメリカの町は180年忘れないのか",
+      "youtube_url": "",
+      "video_drive": "https://drive.google.com/file/d/1aiqW-XRPTkIRs2ZOU8F-mtHp1PQmouaZ/view?usp=drivesdk",
+      "thumbnail_drive": "https://drive.google.com/file/d/1gUhUbisiOvRjI39Bq8r0pZQ8dnrl2Ogl/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/1rGvxXFZB7vdF5Acr7S8ITuT9_Hz7YEQi",
+      "video_id": "",
+      "video_sha256": "4f591e1e57b18c58fc2b670e857b72f03bcfefa006d2a033afa1718f959e17ed",
+      "thumbnail_sha256": "5b5777dd0188c393878f1cf834620af94225e49b8ccc6c4b7ee7f4e004addb97",
+      "updated_at": "2026-12-11 00:45",
+      "ab_thumbnails": [
+        {
+          "label": "A_大統領の手紙",
+          "url": "https://drive.google.com/file/d/1x7nszS0fdQW5Ay8CJCD7wAvli_gVoZxw/view?usp=drivesdk"
+        },
+        {
+          "label": "B_教会の席",
+          "url": "https://drive.google.com/file/d/1-tj-jvbrLthY8GuLTgpVTI01AdCagJzc/view?usp=drivesdk"
+        },
+        {
+          "label": "C_黒船",
+          "url": "https://drive.google.com/file/d/1-DcJ-ro-eOO_0-pE6QqHSCETOQNXoasN/view?usp=drivesdk"
+        }
+      ]
     }
   ]
 }
