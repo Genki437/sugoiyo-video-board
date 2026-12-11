@@ -147,6 +147,38 @@
       "thumbnail_sha256": "de9302a11cbce21b38f9b5ad04023a97d26ab20db00eeb057f5d5aa48ed78a3b",
       "updated_at": "2026-12-11 01:00",
       "ab_thumbnails": []
+    },
+    {
+      "no": "8",
+      "project": "seikan_tunnel_motion2d_v1",
+      "status": "公開済み",
+      "publish_at": "2026-11-21 19:00",
+      "title": "日本の技術の極致。青函トンネルが毎分20トンの水に耐え続ける理由",
+      "youtube_url": "https://youtu.be/UVcKQFJciVI",
+      "video_drive": "",
+      "thumbnail_drive": "https://drive.google.com/file/d/1TeB5khHtkn5X_EjpUP5uUiOJ11YSAv0H/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/1DLZnxk81DhXetyfVQhSks8jl2h_6EXSj",
+      "video_id": "UVcKQFJciVI",
+      "video_sha256": "",
+      "thumbnail_sha256": "3693440f50fc6c18b2ad95a1f2d730dbc53ea3ba22bbdb5b5aac6f807d7802ad",
+      "updated_at": "2026-12-11 11:48",
+      "ab_thumbnails": []
+    },
+    {
+      "no": "9",
+      "project": "hayabusa_return_motion2d_v13c",
+      "status": "公開済み",
+      "publish_at": "2026-11-11 19:00",
+      "title": "宇宙探査機はやぶさ、7週間の宇宙漂流。絶体絶命からの奇跡の生還【燃料全漏れ・エンジン4基すべて不具合】",
+      "youtube_url": "https://youtu.be/XzY4gxcFLwY",
+      "video_drive": "https://drive.google.com/file/d/1afSWNdPjqzS2iH2vnbYDdfEsY_5Fu-YU/view?usp=drivesdk",
+      "thumbnail_drive": "https://drive.google.com/file/d/1Kgqrn6FJ9sAcFy6bgXKJEzq2miQct6NP/view?usp=drivesdk",
+      "folder_drive": "https://drive.google.com/drive/folders/1VQlRoNYLEVVlqPm0z2-VP1txBPDKmeAe",
+      "video_id": "XzY4gxcFLwY",
+      "video_sha256": "336199856df172065a13603c6b45070c85422fcabc152e5f772efa7aa7b0408a",
+      "thumbnail_sha256": "2a044a9b22dc115a2f2164055391a6ed4c3478a124219c7b0df0f7be5b9c7cdf",
+      "updated_at": "2026-12-11 11:48",
+      "ab_thumbnails": []
     }
   ]
 }
