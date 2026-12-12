@@ -14,7 +14,7 @@
       "video_id": "LUplZAMDOXg",
       "video_sha256": "361347b95cd62de9c2fc950084fe2a0f586bb856bc48ae741c134280d76e98d4",
       "thumbnail_sha256": "417c2c1a442c972fe0d5ffc1e0ef450197afada2fa857130ba9f476a84f8fc25",
-      "updated_at": "2026-10-10 03:34",
+      "updated_at": "2026-12-12 23:01",
       "ab_thumbnails": []
     },
     {
@@ -41,12 +41,12 @@
       "title": "【明治のVIVANT】1人で帝政ロシアを内部崩壊寸前に追い込んだ伝説の日本スパイ 明石元二郎",
       "youtube_url": "https://youtu.be/N4zKhoR6EUY",
       "video_drive": "https://drive.google.com/file/d/1dIPyCpPJuWJXeToJURIipK8s0td3pM8U/view?usp=drivesdk",
-      "thumbnail_drive": "https://drive.google.com/file/d/1axD3M4xgtmJIENHau43uNJnqoOjTeS_T/view?usp=sharing",
+      "thumbnail_drive": "https://drive.google.com/file/d/1tcR_e6jYfqtcSxtGcqXO51_MGcZOI3r6/view?usp=drivesdk",
       "folder_drive": "https://drive.google.com/drive/folders/1d78I2Vms22aEOSNHvCAPf9db_fOgcE4B",
       "video_id": "N4zKhoR6EUY",
       "video_sha256": "40a13b161326d43036a384aa96e57a4316d4f1238171b5713b20d7d3681fc9ba",
       "thumbnail_sha256": "23a272fb24fa3d24c91d181a05a12d8e6edfa81c089e174c5afba0650a06521f",
-      "updated_at": "2026-10-10 04:26",
+      "updated_at": "2026-12-12 23:00",
       "ab_thumbnails": [
         {
           "label": "B修正版",
@@ -75,13 +75,13 @@
       "video_id": "KEA0Olrlgl8",
       "video_sha256": "ae0a2169933158c1a82cf3ea1c8c9e79990b95e8bdaa58dc8dc2514708187513",
       "thumbnail_sha256": "23a8ec94de7b226e30774779def7197788f5143fe257de0d11c2618d75362b50",
-      "updated_at": "2026-10-10 03:36",
+      "updated_at": "2026-12-12 23:01",
       "ab_thumbnails": []
     },
     {
       "no": "5",
       "project": "john_manjiro_motion2d",
-      "status": "公開予約",
+      "status": "公開済み",
       "publish_at": "2026-12-11 19:00",
       "title": "ジョン万次郎　14歳で漂流した漁師の子を、なぜアメリカの町は180年忘れないのか",
       "youtube_url": "https://youtu.be/i3e51ByBhA8",
@@ -91,7 +91,7 @@
       "video_id": "i3e51ByBhA8",
       "video_sha256": "4f591e1e57b18c58fc2b670e857b72f03bcfefa006d2a033afa1718f959e17ed",
       "thumbnail_sha256": "5b5777dd0188c393878f1cf834620af94225e49b8ccc6c4b7ee7f4e004addb97",
-      "updated_at": "2026-12-11 01:00",
+      "updated_at": "2026-12-12 23:01",
       "ab_thumbnails": [
         {
           "label": "A_大統領の手紙",
@@ -120,7 +120,7 @@
       "video_id": "CQ-veGI0q34",
       "video_sha256": "1294c3a5ca96e8c6fa31e47c1a79d3293d14341d773cd7f4f8164d2622477797",
       "thumbnail_sha256": "1e9a91e106071f2058c251f18ff04592206bebe21e05903f164a933ec02850d3",
-      "updated_at": "2026-12-11 00:59",
+      "updated_at": "2026-12-12 23:01",
       "ab_thumbnails": [
         {
           "label": "C_左右比較",
@@ -145,7 +145,7 @@
       "video_id": "HaCprNRHJzY",
       "video_sha256": "c887b875ed478b8d8592837f34dcddc886c09f4e6019188572417b4814554ae9",
       "thumbnail_sha256": "de9302a11cbce21b38f9b5ad04023a97d26ab20db00eeb057f5d5aa48ed78a3b",
-      "updated_at": "2026-12-11 01:00",
+      "updated_at": "2026-12-12 23:01",
       "ab_thumbnails": []
     },
     {
